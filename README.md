@@ -1,5 +1,4 @@
 # 🎮 Video Game Sales System
-## CNIT 450 - Enterprise Application Development | Spring 2026
 
 ---
 
